@@ -41,13 +41,13 @@ const CONFIG = {
     { url: "/fotos/5.jpg", caption: "Un dia muy divertido" },
     { url: "/fotos/6.jpg", caption: "Tu acompañandome en mis locuras" },
   ],
-  nextDateISO: "2025-12-01T19:30:00",
+  nextDateISO: "2025-11-14T19:30:00",
  
   music: {
     
     spotifyUrl: "https://open.spotify.com/playlist/2fTcGqGmXtUgWWhT4qimfC?si=8e3bb3f648a74c1b",
   },
-  whatsappNumber: "+593980212709",
+  whatsappNumber: "+593980515709",
   secret: {
     passcode: "yapi",
     message:
